@@ -1,17 +1,15 @@
 {
-    "timestamp": "2026-12-06 07:17:54",
+    "timestamp": "2026-12-06 14:25:34",
     "meters": {
         "37005309": {
-            "success": true,
-            "error": null,
-            "balance_fetched": 476.96,
-            "balance_changed": true
+            "success": false,
+            "error": "Scraping failed (timeout or no data)",
+            "balance_fetched": null
         },
         "37006814": {
-            "success": true,
-            "error": null,
-            "balance_fetched": 877.32,
-            "balance_changed": true
+            "success": false,
+            "error": "Scraping failed (timeout or no data)",
+            "balance_fetched": null
         },
         "37001280": {
             "success": true,
