@@ -1,40 +1,40 @@
 {
-    "timestamp": "2026-12-05 14:39:53",
+    "timestamp": "2026-12-06 07:17:54",
     "meters": {
         "37005309": {
             "success": true,
             "error": null,
-            "balance_fetched": 490.74,
+            "balance_fetched": 476.96,
             "balance_changed": true
         },
         "37006814": {
             "success": true,
             "error": null,
-            "balance_fetched": 891.27,
+            "balance_fetched": 877.32,
             "balance_changed": true
         },
         "37001280": {
             "success": true,
             "error": null,
-            "balance_fetched": 1181.19,
+            "balance_fetched": 1139.7,
             "balance_changed": true
         },
         "37009693": {
             "success": true,
             "error": null,
-            "balance_fetched": 373.86,
+            "balance_fetched": 353.17,
             "balance_changed": true
         },
         "37005104": {
             "success": true,
             "error": null,
-            "balance_fetched": -346.94,
+            "balance_fetched": -361.7,
             "balance_changed": true
         },
         "37002391": {
             "success": true,
             "error": null,
-            "balance_fetched": 214.21,
+            "balance_fetched": 209.93,
             "balance_changed": true
         }
     }
