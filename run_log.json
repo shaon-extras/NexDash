@@ -1,38 +1,40 @@
 {
-    "timestamp": "2026-12-06 14:25:34",
+    "timestamp": "2026-12-07 07:31:40",
     "meters": {
         "37005309": {
-            "success": false,
-            "error": "Scraping failed (timeout or no data)",
-            "balance_fetched": null
+            "success": true,
+            "error": null,
+            "balance_fetched": 463.98,
+            "balance_changed": true
         },
         "37006814": {
-            "success": false,
-            "error": "Scraping failed (timeout or no data)",
-            "balance_fetched": null
+            "success": true,
+            "error": null,
+            "balance_fetched": 867.31,
+            "balance_changed": true
         },
         "37001280": {
             "success": true,
             "error": null,
-            "balance_fetched": 1139.7,
+            "balance_fetched": 1099.66,
             "balance_changed": true
         },
         "37009693": {
             "success": true,
             "error": null,
-            "balance_fetched": 353.17,
+            "balance_fetched": 330.7,
             "balance_changed": true
         },
         "37005104": {
             "success": true,
             "error": null,
-            "balance_fetched": -361.7,
+            "balance_fetched": -395.84,
             "balance_changed": true
         },
         "37002391": {
             "success": true,
             "error": null,
-            "balance_fetched": 209.93,
+            "balance_fetched": 203.13,
             "balance_changed": true
         }
     }
