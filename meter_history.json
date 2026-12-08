@@ -3,12 +3,6 @@
         "37005309": {
             "history": [
                 {
-                    "balance_date": "2026-12-01",
-                    "balance": 538.6,
-                    "usage": 22.17,
-                    "recorded_at": "2026-12-01 22:53:45"
-                },
-                {
                     "balance_date": "2026-12-02",
                     "balance": 525.93,
                     "usage": 12.67,
@@ -43,10 +37,16 @@
                     "balance": 463.98,
                     "usage": 12.98,
                     "recorded_at": "2026-12-07 15:17:04"
+                },
+                {
+                    "balance_date": "2026-12-08",
+                    "balance": 452.67,
+                    "usage": 11.31,
+                    "recorded_at": "2026-12-08 12:34:19"
                 }
             ],
-            "monthly_total": 74.62,
-            "last_balance": 463.98,
+            "monthly_total": 85.93,
+            "last_balance": 452.67,
             "monthly_totals": [
                 {
                     "month": "2026-07",
@@ -72,12 +72,6 @@
         },
         "37006814": {
             "history": [
-                {
-                    "balance_date": "2026-12-01",
-                    "balance": 943.57,
-                    "usage": 25.87,
-                    "recorded_at": "2026-12-01 22:53:45"
-                },
                 {
                     "balance_date": "2026-12-02",
                     "balance": 930.52,
@@ -113,10 +107,16 @@
                     "balance": 867.31,
                     "usage": 10.01,
                     "recorded_at": "2026-12-07 15:17:04"
+                },
+                {
+                    "balance_date": "2026-12-08",
+                    "balance": 856.07,
+                    "usage": 11.24,
+                    "recorded_at": "2026-12-08 12:34:19"
                 }
             ],
-            "monthly_total": 76.26,
-            "last_balance": 867.31,
+            "monthly_total": 87.5,
+            "last_balance": 856.07,
             "monthly_totals": [
                 {
                     "month": "2026-07",
@@ -142,12 +142,6 @@
         },
         "37001280": {
             "history": [
-                {
-                    "balance_date": "2026-12-01",
-                    "balance": 51.73,
-                    "usage": 41.04,
-                    "recorded_at": "2026-12-01 22:53:45"
-                },
                 {
                     "balance_date": "2026-12-02",
                     "balance": -0.24,
@@ -183,10 +177,16 @@
                     "balance": 1099.66,
                     "usage": 40.04,
                     "recorded_at": "2026-12-07 15:17:04"
+                },
+                {
+                    "balance_date": "2026-12-08",
+                    "balance": 1060.42,
+                    "usage": 39.24,
+                    "recorded_at": "2026-12-08 12:34:19"
                 }
             ],
-            "monthly_total": 219.03,
-            "last_balance": 1099.66,
+            "monthly_total": 258.27,
+            "last_balance": 1060.42,
             "monthly_totals": [
                 {
                     "month": "2026-07",
@@ -212,12 +212,6 @@
         },
         "37009693": {
             "history": [
-                {
-                    "balance_date": "2026-12-01",
-                    "balance": 467.61,
-                    "usage": 23.87,
-                    "recorded_at": "2026-12-01 22:53:45"
-                },
                 {
                     "balance_date": "2026-12-02",
                     "balance": 443.18,
@@ -253,10 +247,16 @@
                     "balance": 330.7,
                     "usage": 22.47,
                     "recorded_at": "2026-12-07 15:17:04"
+                },
+                {
+                    "balance_date": "2026-12-08",
+                    "balance": 310.35,
+                    "usage": 20.35,
+                    "recorded_at": "2026-12-08 12:34:19"
                 }
             ],
-            "monthly_total": 136.91,
-            "last_balance": 330.7,
+            "monthly_total": 157.26,
+            "last_balance": 310.35,
             "monthly_totals": [
                 {
                     "month": "2026-07",
@@ -282,12 +282,6 @@
         },
         "37005104": {
             "history": [
-                {
-                    "balance_date": "2026-12-01",
-                    "balance": -265.38,
-                    "usage": 11.85,
-                    "recorded_at": "2026-12-01 22:53:45"
-                },
                 {
                     "balance_date": "2026-12-02",
                     "balance": -299.62,
@@ -323,10 +317,16 @@
                     "balance": -395.84,
                     "usage": 34.14,
                     "recorded_at": "2026-12-07 15:17:04"
+                },
+                {
+                    "balance_date": "2026-12-08",
+                    "balance": -432.55,
+                    "usage": 36.71,
+                    "recorded_at": "2026-12-08 12:34:19"
                 }
             ],
-            "monthly_total": 130.46,
-            "last_balance": -395.84,
+            "monthly_total": 167.17000000000002,
+            "last_balance": -432.55,
             "monthly_totals": [
                 {
                     "month": "2026-07",
@@ -352,12 +352,6 @@
         },
         "37002391": {
             "history": [
-                {
-                    "balance_date": "2026-12-01",
-                    "balance": 241.13,
-                    "usage": 5.45,
-                    "recorded_at": "2026-12-01 22:53:45"
-                },
                 {
                     "balance_date": "2026-12-02",
                     "balance": 234.36,
@@ -393,10 +387,16 @@
                     "balance": 203.13,
                     "usage": 6.8,
                     "recorded_at": "2026-12-07 15:17:04"
+                },
+                {
+                    "balance_date": "2026-12-08",
+                    "balance": 196.49,
+                    "usage": 6.64,
+                    "recorded_at": "2026-12-08 12:34:19"
                 }
             ],
-            "monthly_total": 38.0,
-            "last_balance": 203.13,
+            "monthly_total": 44.64,
+            "last_balance": 196.49,
             "monthly_totals": [
                 {
                     "month": "2026-07",
@@ -422,11 +422,11 @@
         }
     },
     "last_run": {
-        "37005309": "2026-12-07 15:17:04",
-        "37006814": "2026-12-07 15:17:04",
-        "37001280": "2026-12-07 15:17:04",
-        "37009693": "2026-12-07 15:17:04",
-        "37005104": "2026-12-07 15:17:04",
-        "37002391": "2026-12-07 15:17:04"
+        "37005309": "2026-12-08 12:34:19",
+        "37006814": "2026-12-08 12:34:19",
+        "37001280": "2026-12-08 12:34:19",
+        "37009693": "2026-12-08 12:34:19",
+        "37005104": "2026-12-08 12:34:19",
+        "37002391": "2026-12-08 12:34:19"
     }
 }
